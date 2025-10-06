@@ -1,0 +1,15 @@
+    .caption-block {
+      margin-top: 14px;
+    }
+    .caption {
+      font-weight: 600;
+      font-size: 15px;
+      font-style: italic;
+      color: #fddde6;
+      margin: 2px 0; /* lebih rapat */
+    }
+    .caption.ayat {
+      font-weight: 400;
+      font-size: 14px;
+      color: #ffeaf1;
+    }
